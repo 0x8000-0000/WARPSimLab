@@ -6,8 +6,8 @@ WARPSimLab is a personal financial simulator that runs on your desktop. It helps
 different assumptions about income, spending, taxes, investments, and retirement
 can affect your long-term financial future.
 
-It supports deterministic projections — a single path through the simulator using
-the assumptions you enter — as well as Monte Carlo simulation, historical
+It supports deterministic projections â€” a single path through the simulator using
+the assumptions you enter â€” as well as Monte Carlo simulation, historical
 market-window analysis, and report generation.
 
 The project is intended for education and exploratory planning. Results are
@@ -30,7 +30,7 @@ guarantee that simulated outcomes will occur.
 
 ## Key features
 
-- Added three comparitive reports - one for Expenses, one for Asset Allocations and one for Retirement/Social Security
+- Added three comparative reports - one for Expenses, one for Asset Allocations and one for Retirement/Social Security
 
 Tax and other financial rules are simplified simulation inputs and logic. Their
 presence does not establish current or complete tax-law accuracy.
